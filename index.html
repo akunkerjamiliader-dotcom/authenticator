@@ -8,32 +8,32 @@
 <link rel="icon" href="icon-192.png">
 <title>VELIX Authenticator</title>
 <style>
-:root{color-scheme:dark;--bg:#0b141a;--card:#1b2a33;--tx:#e6e8ea;--mut:#9aa7b0;--ac:#2563eb;--code:#7fcfff;--line:#3a464e}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font:16px system-ui,sans-serif;background:var(--bg);color:var(--tx);min-height:100vh}
-[hidden]{display:none!important}
-.wrap{max-width:520px;margin:auto;padding:16px 16px 100px}
-.logo{width:72px;height:72px;border-radius:20px;background:linear-gradient(135deg,#4f46e5,#06b6d4);display:grid;place-items:center;color:#fff;font:800 38px system-ui;margin:0 auto 14px}
-#lock{text-align:center;padding-top:12vh}
-h1{font-size:22px}p{color:var(--mut);font-size:14px;margin:8px 0 16px}
-input,select{width:100%;padding:13px;margin:6px 0;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:inherit}
-button,.btn{display:block;width:100%;padding:13px;margin:8px 0;border:0;border-radius:12px;background:var(--ac);color:#fff;font:600 15px system-ui;text-align:center;cursor:pointer}
-button.alt,.btn.alt{background:transparent;border:1px solid var(--line);color:var(--tx)}
-button.red{background:#dc2626}
-header{display:flex;align-items:center;gap:4px;background:var(--card);border-radius:40px;padding:6px 10px;margin-bottom:12px}
-header input{margin:0;border:0;background:none;outline:0;flex:1;min-width:0;padding:10px 6px;font-size:17px}
-header button{width:42px;height:42px;flex:none;margin:0;padding:0;background:none;display:grid;place-items:center;color:var(--tx);border-radius:50%}
-header #avatar{width:36px;height:36px;background:#7e57c2;color:#fff;font-size:17px}
-svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.item{display:flex;align-items:center;gap:12px;padding:16px 8px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-.info{flex:1;min-width:0}.name{font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.code{font-size:42px;line-height:1.2;color:var(--code);font-variant-numeric:tabular-nums}
-.code.soon{color:#ff8a80}
-.pie{width:30px;height:30px;border-radius:50%;flex:none}
-#fab{position:fixed;right:max(24px,calc(50% - 236px));bottom:28px;width:68px;height:68px;border-radius:20px;padding:0;background:var(--card);color:var(--code);display:grid;place-items:center;box-shadow:0 4px 14px #0008}
-#fab svg{width:34px;height:34px;stroke-width:3}
-dialog{margin:auto;width:92%;max-width:420px;max-height:90vh;border:0;border-radius:20px;padding:20px;background:var(--card);color:var(--tx)}
-dialog::backdrop{background:#000a}
+:root{color-scheme:dark;--bg:#0b141a;--card:#1b2a33;--tx:#e6e8ea;--mut:#9aa7b0;--ac:#2563eb;--code:#7fcfff;--line:#3a464e}root{color-scheme:dark;--bg:#0b141a;--card:#1b2a33;--tx:#e6e8ea;--mut:#9aa7b0;--ac:#2563eb;--code:#7fcfff;--line:#3a464e}
+*{box-sizing:border-box;margin:0;padding:0}{box-sizing:border-box;margin:0;padding:0}
+body{font:16px system-ui,sans-serif;background:var(--bg);color:var(--tx);min-height:100vh}{font:16px system-ui,sans-serif;background:var(--bg);color:var(--tx);min-height:100vh}
+[tersembunyi]{tampilkan:tidak ada!penting}hidden]{display:none!important}
+.wrap{max-width:520px;margin:auto;padding:16px 16px 100px}wrap{max-width:520px;margin:auto;padding:16px 16px 100px}
+.logo{width:72px;height:72px;border-radius:20px;background:linear-gradient(135deg,#4f46e5,#06b6d4);display:grid;place-items:center;color:#fff;font:800 38px system-ui;margin:0 auto 14px}logo{width:72px;height:72px;border-radius:20px;background:linear-gradient(135deg,#4f46e5,#06b6d4);display:grid;place-items:center;color:#fff;font:800 38px system-ui;margin:0 auto 14px}
+#lock{text-align:center;padding-top:12vh}{text-align:center;padding-top:12vh}
+h1{font-size:22px}p{color:var(--mut);font-size:14px;margin:8px 0 16px}{font-size:22px}p{color:var(--mut);font-size:14px;margin:8px 0 16px}
+input,select{width:100%;padding:13px;margin:6px 0;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:inherit},select{width:100%;padding:13px;margin:6px 0;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:inherit}
+tombol,.btn{tampilan:blok;lebar:100%;padding:13px;margin:8px 0;border:0;radius-border:12px;latar belakang:var(--ac);warna:#fff;font:600 15px system-ui;perataan teks:tengah;kursor:penunjuk},.btn{display:block;width:100%;padding:13px;margin:8px 0;border:0;border-radius:12px;background:var(--ac);color:#fff;font:600 15px system-ui;text-align:center;cursor:pointer}
+button.alt,.btn.alt{latar belakang:transparan;batas:1px solid var(--line);color:var(--tx)}.alt,.btn.alt{background:transparent;border:1px solid var(--line);color:var(--tx)}
+tombol.merah{latar belakang:#dc2626}.red{background:#dc2626}
+header{display:flex;align-items:center;gap:4px;background:var(--card);border-radius:40px;padding:6px 10px;margin-bottom:12px}{display:flex;align-items:center;gap:4px;background:var(--card);border-radius:40px;padding:6px 10px;margin-bottom:12px}
+input header{margin:0;border:0;background:none;outline:0;flex:1;min-width:0;padding:10px 6px;font-size:17px} input{margin:0;border:0;background:none;outline:0;flex:1;min-width:0;padding:10px 6px;font-size:17px}
+tombol header{lebar:42px;tinggi:42px;fleksibel:tidak ada;margin:0;padding:0;latar belakang:tidak ada;tampilan:grid;tempatkan-item:tengah;warna:var(--tx);radius-batas:50%} button{width:42px;height:42px;flex:none;margin:0;padding:0;background:none;display:grid;place-items:center;color:var(--tx);border-radius:50%}
+header #avatar{width:36px;height:36px;background:#7e57c2;color:#fff;font-size:17px} #avatar{width:36px;height:36px;background:#7e57c2;color:#fff;font-size:17px}
+svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.item{display:flex;align-items:center;gap:12px;padding:16px 8px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}item{display:flex;align-items:center;gap:12px;padding:16px 8px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.info{flex:1;min-width:0}.name{font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}info{flex:1;min-width:0}.name{font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.code{font-size:42px;line-height:1.2;color:var(--code);font-variant-numeric:tabular-nums}code{font-size:42px;line-height:1.2;color:var(--code);font-variant-numeric:tabular-nums}
+.code.segera{warna:#ff8a80}code.soon{color:#ff8a80}
+.pie{width:30px;height:30px;border-radius:50%;flex:none}pie{width:30px;height:30px;border-radius:50%;flex:none}
+#fab{position:fixed;right:max(24px,calc(50% - 236px));bottom:28px;width:68px;height:68px;border-radius:20px;padding:0;background:var(--card);color:var(--code);display:grid;place-items:center;box-shadow:0 4px 14px #0008}{position:fixed;right:max(24px,calc(50% - 236px));bottom:28px;width:68px;height:68px;border-radius:20px;padding:0;background:var(--card);color:var(--code);display:grid;place-items:center;box-shadow:0 4px 14px #0008}
+#fab svg{width:34px;height:34px;stroke-width:3} svg{width:34px;height:34px;stroke-width:3}
+dialog{margin:auto;width:92%;max-width:420px;max-height:90vh;border:0;border-radius:20px;padding:20px;background:var(--card);color:var(--tx)}{margin:auto;width:92%;max-width:420px;max-height:90vh;border:0;border-radius:20px;padding:20px;background:var(--card);color:var(--tx)}
+dialog::backdrop{background:#000a}::backdrop{background:#000a}
 video{width:100%;border-radius:12px;margin-top:8px}
 #toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:#111827;color:#fff;padding:10px 18px;border-radius:30px;font-size:14px;z-index:9;width:max-content;max-width:90%}
 #add{margin:auto max(24px,calc(50% - 236px)) 108px auto;width:auto;background:none;padding:0;overflow:visible}
